@@ -396,18 +396,21 @@ header {
 .experience {
   margin-bottom: 20px;
 }
-.experience--buzzly .title-experience.buzzly {
+.experience--adle .title-experience.adle {
   color: #fff;
 }
-.experience--buzzly .container-preview-experience {
+.experience--adle .container-preview-experience {
   margin: 1rem 0;
   border-radius: 10px;
   overflow: hidden;
+  height: auto;
+  aspect-ratio: 16 / 9;
 }
-.experience--buzzly .container-preview-experience img {
+.experience--adle .container-preview-experience img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: top;
   display: block;
 }
 .container-preview-experience {
@@ -420,7 +423,7 @@ header {
   margin-top: 15px;
   line-height: 1.5;
 }
-.title-experience.buzzly {
+.title-experience.adle {
   color: var(--primary-color);
 }
 .experience-date {
